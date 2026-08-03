@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICT Study Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h1>ICT Study Assistant</h1>
+      <select id="courseSelect">
+        <option value="general">General ICT</option>
+        <option value="networking">Networking</option>
+        <option value="databases">Databases</option>
+        <option value="programming">Programming Basics</option>
+      </select>
+    </header>
+
+    <div id="chatWindow" class="chat-window">
+      <div class="message assistant">
+        Hi! I'm your ICT study assistant. Pick a course above and ask me anything about it.
+      </div>
+    </div>
+
+    <form id="chatForm" class="chat-form">
+      <input
+        type="text"
+        id="userInput"
+        placeholder="Ask a question..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
